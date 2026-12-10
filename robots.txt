@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://piertraclimb.github.io/tarkov-spt-ammo-chart/sitemap.xml

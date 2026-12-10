@@ -1,0 +1,16 @@
+tarkov-spt
+tarkov-spt-windows
+tarkov-spt-offline
+tarkov-spt-tool
+spt
+tarkov
+ammo-chart
+ballistics
+tarkov-spt-save-editor
+tarkov-spt-config-editor
+tarkov-spt-profile-manager
+tarkov-spt-ammo-chart
+tarkov-spt-ammo-chart-windows
+spt-ammo-chart
+tarkov-spt-caliber-filters
+tarkov-spt-penetration-sorting
